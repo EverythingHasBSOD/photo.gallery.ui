@@ -1,0 +1,200 @@
+html {font-family:'GorDIN Black', 'Bahncshrift SemiBold', 'Arial', 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+padding: 0px;
+margin: 0px;
+background: whitesmoke;}
+
+.flitem {
+    margin: 0px;
+}
+
+.cr01 {
+    font-family: monospace;
+    text-shadow: 2px 0.1px 10px rgb(120, 119, 119);
+}
+
+.span01 {color: gold;
+text-align: center;
+text-transform: uppercase;
+border: 5px green;}
+
+.i2 {float: right;
+margin-right: 625px;}
+
+.i1 {float: left;
+margin-left: 625px;}
+
+.holder_creditsBOX {
+    float: left;
+    padding: 15px;
+    margin-left: 3px;
+    margin-right: 3px;
+}
+
+.nograph {flex-direction: column;
+display: flex;}
+
+.fnaf {
+    border: 2px solid;
+    float: inline-end;
+    height: 595px;
+    padding: 15px;
+    background-color: #ebf1ff;
+}
+
+.gallery {text-align: center;
+text-shadow: 1px 3px 7px #3a3a06;
+border: 5px green;}
+
+.metrocop {
+    text-shadow: 1px 2px 3px  rgb(120, 119, 119);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.Flex_containerMain {
+    height: 565px;
+    width: 990px;
+    padding: 30px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    display: inline-flex; 
+    overflow: scroll;
+    gap: 10px;
+}
+
+.fa-solid {
+    padding: 10px;
+    height: 100px;
+    width: 100px;
+    background-color: #87ffa7;
+    margin-left: 25px;
+    margin-bottom: 35px;
+}
+
+.fa-solid:hover {
+    padding: 10px;
+    background-color: #87edff;
+}
+
+img {
+    box-shadow: 1px 3px 7px 2px black;
+    height: 639px;
+}
+
+/* }{{{}{}{}{}{}{}{}{{}{}}{}{}{}{}{}{}}{}{}{}{}{}{}{}{}{}{{}{}{}{}{}{}{}{}}{}{{{}}{{{}}{}{}{}{}{}{}{}{}{}{}{}{}{}{}}{}{}{}{}}} */
+
+.item {border: 1px solid #bfbfbfbf;
+background-color: #bfbfbf;
+height: 200px;
+width: 200px;
+text-align: center;
+margin: 20px;
+font-size: 200px;
+}
+
+.cls {margin: 10px ;}
+
+button {
+background-color: whitesmoke;
+color: black;
+border-radius: 0px;
+border: outset black;
+padding: 10px;
+box-shadow: 2px 2px 10px rgb(120, 119, 119);
+margin-bottom: 10px;
+}
+
+audio {
+    height: 100px;
+display: inline;
+border: 0px;
+padding: 0px;
+margin: 0px;
+font-family: 'GorDIN Black', 'Bahncshrift SemiBold', 'Trebuchet Source', 'Trebuchet MS', sans-serif;}
+
+.imgclass {
+margin: 0px;
+padding: 0px;
+display: inline;
+float: left;
+}
+
+button {
+    font-family: 'GorDIN Black', 'Bahncshrift SemiBold', 'Trebuchet Source', 'Trebuchet MS', sans-serif;
+}
+
+button:hover {
+    border: gray inset;
+    border-radius: 100px;
+    transition: 1s;
+    cursor: pointer;
+    
+}
+
+p {text-shadow: 2px 0.1px 10px black;}
+
+.class {display: inline;
+margin: 4%;
+padding :0px;
+float: left;}
+
+hr {margin: 30px;}
+
+img {display: inline;
+float: left;
+margin-top: 0% !important;
+padding : 0px;
+margin-bottom: 0px;}
+
+.slashdot {background-color: black;
+    border-radius: 9px;
+margin: 0% ;}
+
+.noclick {background-color: black;
+    border-radius: 9px;
+margin: 0%;}
+
+.onclick {text-transform: capitalize;}
+
+.strong01 {column-count: 2;
+column-gap: 40px;
+column-rule: 1px solid black;
+font-family: 'Trebuchet Source', 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+margin-bottom: 10px !important;
+margin-top: 0px !important;}
+
+.images {
+    height: 45px;
+    width: 45px;
+    box-shadow: 0px 0px 0px;
+}
+
+h2 {column-span: all;}
+
+a {
+    text-shadow: 1px 3px 7px 2px black;
+}
+
+.roman {list-style-type: upper-roman;}
+
+a {color: white;}
+
+.alpha {list-style-type: lower-alpha;}
+
+.sv_square {list-style-type: square;}
+
+h1,h2,h3,h4 {text-align: center;}
+
+.charset {text-decoration: underline;
+color: blue;}
+
+.paddin {color: white;
+text-align: center;}
+
+#windowframe {background-color: gainsboro;
+overflow: scroll;
+width: 50%;
+height: 300px;
+padding: 20px;
+}
+
+.shim5 {font-family:'Trebuchet Source', 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;}
